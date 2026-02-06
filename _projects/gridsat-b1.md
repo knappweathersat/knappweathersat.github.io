@@ -26,18 +26,17 @@ As a pioneering climate data record, GridSat merges observations from multiple g
 
 ## Data access
 
-### HTTPS bulk access
-[Data for 1980-present are available by HTTPS download](https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/)
-
-### NOAA Open Data Dissemination (NODD) - AWS
-
-The full period of record is available on the cloud:
-* Description: Gridsat B1
-* Resource type: `S3 Bucket`
-* Amazon Resource Name (ARN): `arn:aws:s3:::noaa-cdr-gridsat-b1-pds`
-* AWS Region: us-east-1
-* AWS CLI Access (No AWS account required): `aws s3 ls --no-sign-request s3://noaa-cdr-gridsat-b1-pds/`
-* Explore: [Browse Bucket](https://noaa-cdr-gridsat-b1-pds.s3.amazonaws.com/index.html)
+* **Preliminary data** (usually 15-day latency) - *preliminary data does not have the final calibration*
+  * [NCEI https access to monthly preliminary data](https://www.ncei.noaa.gov/pub/data/gridsat/)
+* **Operational (Final)** GridSat B1 CDR data (usually 1-6 month latency)
+  * [Data for 1980-present are available by HTTPS download](https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/)
+  * NOAA Open Data Dissemination (NODD) - AWS
+    * Description: Gridsat B1
+    * Resource type: `S3 Bucket`
+    * Amazon Resource Name (ARN): `arn:aws:s3:::noaa-cdr-gridsat-b1-pds`
+    * AWS Region: us-east-1
+    * AWS CLI Access (No AWS account required): `aws s3 ls --no-sign-request s3://noaa-cdr-gridsat-b1-pds/`
+    * Explore: [Browse Bucket](https://noaa-cdr-gridsat-b1-pds.s3.amazonaws.com/index.html)
 
 ## Presentations and papers
 * [GridSat-B1 Poster at the 2026 AMS Annual Meeting](/assets\files\AMS Houston GridSat B1 Poster.pdf)
