@@ -7,13 +7,13 @@ hero_title: "Publications"
 hero_text: "Research contributions to satellite meteorology and climate science"
 ---
 
-Scientific publications provide the transparency and peer validation that clients deserve—they demonstrate not just what I've accomplished, but how that work has been scrutinized and validated by the global scientific community.
+Scientific publications provide the transparency and peer validation that clients deserve - they demonstrate not just what I've accomplished, but how that work has been scrutinized and validated by the global scientific community.
 
 ## Citation Metrics
 
 My research has been widely cited in the atmospheric science community. For comprehensive publication lists, citation metrics, and detailed impact analysis, visit my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=cIVg8P8AAAAJ).
 
-**Key Metrics (as of Jan. 2026)**
+**Key Metrics (as of Feb. 2026)**
 - **Total Citations:** 5,866
 - **h-index:** 20
 - **i10-index:** 27

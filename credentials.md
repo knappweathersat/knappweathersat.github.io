@@ -7,6 +7,12 @@ hero_title: "Credentials"
 hero_text: "Professional qualifications and accomplishments"
 ---
 
+## Education
+
+- **Ph.D., Atmospheric Science**, Colorado State University, 2000
+- **M.S., Atmospheric Science**, Colorado State University, 1996
+- **B.S., Meteorology and Mathematics**, Lyndon State College, 1994
+
 ## Awards Earned
 
 - **2019 NOAA Bronze Medal Award**: Recognition for "leading a multi-year, multi-institutional effort to ensure the continued production and availability of a premier source of cloud information"
@@ -21,7 +27,7 @@ hero_text: "Professional qualifications and accomplishments"
 
 ## Scientific Communication and Public Engagement
 
-More than 50 conference presentations. Other experience include:
+More than 50 conference presentations. Other experience includes:
 
 - Co-chaired major international scientific forums and organized workshops on global climate datasets
 - Received "Best Poster" recognition at two national conferences

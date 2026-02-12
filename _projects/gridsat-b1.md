@@ -22,7 +22,13 @@ related_links:
 
 GridSat-B1 is one of NOAA's first operational Climate Data Records (CDRs), providing a long-term, consistent record of global infrared brightness temperature observations from geostationary satellites. Developed to support critical climate monitoring and research applications, GridSat has established a reputation as a foundational dataset for understanding long-term climate trends and variability.
 
-As a pioneering climate data record, GridSat merges observations from multiple geostationary satellites spanning several decades, creating a seamless, calibrated dataset that enables researchers and decision-makers to analyze climate patterns and changes over time. The product continues to evolve with modernization efforts to incorporate next-generation satellite capabilities while maintaining scientific continuity with the historical record.
+As a pioneering climate data record, GridSat merges observations from multiple geostationary satellites spanning several decades, creating a seamless, calibrated dataset that enables researchers and decision-makers to analyze climate patterns and changes over time.
+
+## Current Status
+
+GridSat is currently being modernized to incorporate next-generation satellite platforms (including GOES-16 through GOES-19) and updated calibration methodologies using VIIRS-based approaches. The goal is seamless extension of this foundational climate record with improved accuracy and operational sustainability.
+
+*Last updated: February 2026*
 
 ## Data access
 

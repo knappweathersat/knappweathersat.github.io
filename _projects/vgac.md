@@ -14,9 +14,13 @@ related_links:
 
 ## Overview
 
-VIIRS Global Area Coverage (VGAC) is a comprehensive satellite record that provides reprojected data from the Visible Infrared Imaging Radiometer Suite (VIIRS) instrument aboard multiple polar-orbiting satellites. VGAC serves as a critical component of NOAA's satellite climate data portfolio, designed to extend the life of historic CDRs therby supporting long-term climate monitoring and research applications.
+VIIRS Global Area Coverage (VGAC) is a comprehensive satellite record that provides reprojected data from the Visible Infrared Imaging Radiometer Suite (VIIRS) instrument aboard multiple polar-orbiting satellites. VGAC serves as a critical component of NOAA's satellite climate data portfolio, designed to extend the life of historic CDRs thereby supporting long-term climate monitoring and research applications.
 
-The product leverages cloud-based processing architectures to ensure efficient, scalable data production and distribution.
+## Current Status
+
+VGAC is under active development, with ongoing work to expand multi-satellite support across all JPSS platforms, implement cloud-based parallel processing architecture, and establish routine operational production capabilities.
+
+*Last updated: February 2026*
 
 ## Data Access
 ### NCEI Archive

@@ -14,12 +14,17 @@
       <li class="dropdown">
         <a href="#" class="dropdown-toggle">Projects</a>
         <ul class="dropdown-menu">
-          {% for project in site.projects %}
-          <li><a href="{{ project.url | relative_url }}">{{ project.title }}</a></li>
-          {% endfor %}
+          <li class="dropdown-header">Active Projects</li>
+          <li><a href="{{ '/gridsat-b1' | relative_url }}">GridSat-B1</a></li>
+          <li><a href="{{ '/vgac' | relative_url }}">VGAC</a></li>
+          <li class="dropdown-divider"></li>
+          <li class="dropdown-header">Legacy Projects</li>
+          <li><a href="{{ '/ibtracs' | relative_url }}">IBTrACS</a></li>
+          <li><a href="{{ '/isccp-h' | relative_url }}">ISCCP-H</a></li>
         </ul>
       </li>
       <li><a href="{{ '/about' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>About me</a></li>
+      <li><a href="{{ '/contact' | relative_url }}" {% if page.url == '/contact/' %}class="active"{% endif %}>Contact</a></li>
     </ul>
   </nav>
 </header>
