@@ -17,14 +17,6 @@ hero_text: "Get in touch for consulting services or collaborations"
 
 **Location:** Asheville, North Carolina
 
-## Areas of Expertise
+## Previous contact info
 
-I can assist with:
-- Satellite platform transitions and data continuity planning
-- Climate Data Record development and modernization
-- Legacy dataset rescue and extension
-- International satellite calibration coordination
-- Tropical cyclone data analysis and applications
-- Technical advisory for satellite programs
-
-Whether you're planning a major satellite transition, need to extend a critical dataset, or require expert guidance on satellite climate science challenges, I bring both the technical depth and operational experience to deliver practical solutions.
+Are you looking for someone with the former ken.knapp@noaa.gov email? He retired from NOAA in 2025 and can now be reached at [info@knappweathersat.com](mailto:info@knappweathersat.com).

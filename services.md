@@ -18,7 +18,14 @@ My business operates according to four key values:
 - **International perspective** - Bringing global best practices to local challenges
 - **Rapid response capability** - Providing quick solutions without sacrificing quality
 
-## Service Offerings
+## Service Offerings: Areas of Expertise
+I can assist with:
+-  Satellite platform transitions and data continuity planning
+- Climate Data Record development and modernization
+- Legacy dataset rescue and extension
+- International satellite calibration coordination
+- Tropical cyclone data analysis and applications
+- Technical advisory for satellite programs
 
 ### Satellite Platform Transitions
 When your data products depend on aging satellite platforms, I help you navigate transitions to next-generation systems (GOES-R, JPSS/VIIRS, Meteosat Third Generation) while maintaining data record continuity.

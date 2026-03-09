@@ -16,6 +16,23 @@ layout: default
 
 <section class="page-content">
   <div class="content-wrapper">
+    {% if page.image_link %}
+    <figure class="page-image" style="float: right; max-width: 400px;">
+      <a href="#" class="image-enlarge" data-image="{{ page.image_link | relative_url }}">
+        <img src="{{ page.image_link | relative_url }}" alt="{{ page.image_alt_text | default: page.title }}" />
+      </a>
+      {% if page.image_caption %}
+      <figcaption>{{ page.image_caption }}</figcaption>
+      {% endif %}
+    </figure>
+    {% endif %}
     {{ content }}
   </div>
 </section>
+
+<!-- Image Modal/Lightbox -->
+<div id="image-modal" class="image-modal">
+  <span class="modal-close">&times;</span>
+  <img class="modal-content" id="modal-image">
+  <div id="modal-caption"></div>
+</div>

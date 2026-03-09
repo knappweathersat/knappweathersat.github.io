@@ -359,7 +359,37 @@ a {
   margin-left: 0;
 }
 
-/* About page figure styling */
+/* Page image styling (right-floating with fixed width) */
+.content-wrapper .page-image {
+  border: 2px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-left: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.content-wrapper .page-image img {
+  cursor: pointer;
+  transition: opacity 0.2s;
+  display: block;
+  width: 100%;
+}
+
+.content-wrapper .page-image img:hover {
+  opacity: 0.9;
+}
+
+.content-wrapper .page-image figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  text-align: center;
+}
+
+/* About page figure styling (for manually added figures) */
 .content-wrapper figure {
   border: 2px solid #ddd;
   padding: 1rem;
@@ -596,6 +626,64 @@ a {
 }
 
 /* ================================
+   Image Modal/Lightbox
+   ================================ */
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  padding-top: 80px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80vh;
+  object-fit: contain;
+  animation: zoom 0.3s;
+}
+
+@keyframes zoom {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+  z-index: 2001;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+  color: var(--color-primary);
+}
+
+#modal-caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* ================================
    Footer
    ================================ */
 .site-footer {
@@ -658,7 +746,8 @@ a {
   }
 
   .content-wrapper figure[style*="float"],
-  .page-content figure[style*="float"] {
+  .page-content figure[style*="float"],
+  .content-wrapper .page-image {
     float: none !important;
     max-width: 100% !important;
     margin-right: 0 !important;

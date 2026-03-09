@@ -5,14 +5,10 @@ permalink: /about/
 hero_image: /assets/images/Carolinas.jpg
 hero_title: "About Me"
 hero_text: "Leading satellite meteorology and climate science innovations"
+image_link: /assets/images/Ken_1983.png
+image_alt_text: "Ken Knapp 1983 Science Fair"
+image_caption: "(top) My 7th grade science fair project <br />(bottom) Still studying hurricanes 40 years later"
 ---
-
-<figure style="float: right; max-width: 400px; margin-left: 2rem; margin-bottom: 1rem;">
-  <img src="/assets/images/Ken_1983.png" alt="Ken Knapp 1983 Science Fair" style="width: 100%; border-radius: 8px; margin-bottom: 0.5rem;">
-  <figcaption style="color: #666; font-size: 0.9rem; margin-top: 0.75rem; line-height: 1.4;">
-    (top) My 7th grade science fair project <br />(bottom) Still studying hurricanes 40 years later
-  </figcaption>
-</figure>
 
 ## Professional Background
 I have spent over 25 years in satellite climate science. I established this company to bring world-class atmospheric expertise directly to organizations tackling today's most challenging weather and climate problems.
