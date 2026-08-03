@@ -14,9 +14,9 @@ Scientific publications provide the transparency and peer validation that client
 My research has been widely cited in the atmospheric science community. For comprehensive publication lists, citation metrics, and detailed impact analysis, visit my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=cIVg8P8AAAAJ).
 
 **Key Metrics (as of Aug. 2026)**
-- **Total Citations:** 11,276
-- **h-index:** 39
-- **i10-index:** 52
+- **Total Citations:** 11,000+
+- **h-index:** 38
+- **i10-index:** 51
 
 ## Selected Publications
 
