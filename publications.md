@@ -13,10 +13,10 @@ Scientific publications provide the transparency and peer validation that client
 
 My research has been widely cited in the atmospheric science community. For comprehensive publication lists, citation metrics, and detailed impact analysis, visit my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=cIVg8P8AAAAJ).
 
-**Key Metrics (as of Feb. 2026)**
-- **Total Citations:** 5,866
-- **h-index:** 20
-- **i10-index:** 27
+**Key Metrics (as of Aug. 2026)**
+- **Total Citations:** 11,276
+- **h-index:** 39
+- **i10-index:** 52
 
 ## Selected Publications
 
@@ -25,12 +25,12 @@ My publications span satellite climate data record development, tropical cyclone
 ### IBTrACS - International Best Track Archive for Climate Stewardship
 **Knapp, K.R.**, M.C. Kruk, D.H. Levinson, H.J. Diamond, C.J. Neumann (2010)
 *Bulletin of the American Meteorological Society*, 91(3), 363-376    
-[**3,250+ citations**](https://doi.org/10.1175/2009BAMS2755.1) - *Foundational database unifying global tropical cyclone data for climate research*
+[**3,600+ citations**](https://doi.org/10.1175/2009BAMS2755.1) - *Foundational database unifying global tropical cyclone data for climate research*
 
 ### Globally Gridded Satellite Observations for Climate Studies (GridSat-B1 CDR)
 **Knapp, K.R.**, S. Ansari, C.L. Bain, M.A. Bourassa, M.J. Dickinson, C. Funk, et al. (2011)
 *Bulletin of the American Meteorological Society*, 92(7), 893  
-[**425+ citations**](https://doi.org/10.1175/2011BAMS3039.1) - *GridSat Climate Data Record methodology and applications*
+[**465+ citations**](https://doi.org/10.1175/2011BAMS3039.1) - *GridSat Climate Data Record methodology and applications*
 
 ### Quantifying Interagency Differences in Tropical Cyclone Best-Track Wind Speed Estimates
 **Knapp, K.R.**, M.C. Kruk (2010)
@@ -40,7 +40,12 @@ My publications span satellite climate data record development, tropical cyclone
 ### Scientific Data Stewardship of ISCCP B1 Global Geostationary Observations
 **Knapp, K.R.** (2008)
 *Journal of Applied Remote Sensing*, 2(1), 023548  
-[**170+ citations**](https://doi.org/10.1117/1.3043461) - Framework for geostationary satellite climate data stewardship
+[**180+ citations**](https://doi.org/10.1117/1.3043461) - Framework for geostationary satellite climate data stewardship
+
+### Toward aerosol optical depth retrievals over land from GOES visible radiances: determining surface reflectance
+**Knapp, K.R.**, R. Frouin, S. Kondragunta, A. Prados (2005)
+*International Journal of Remote Sensing*, 26(18), 4097-4116  
+[**130+ citations**](https://doi.org/10.1080/01431160500099329) - Development of a GOES aerosol optical depth retrieval algorithm
 
 ### Calibration Assessment of ISCCP Geostationary Infrared Observations
 **Knapp, K.R.** (2008)
