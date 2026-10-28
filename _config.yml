@@ -27,6 +27,8 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://knappweathersat.com" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
 github_username:  knappweathersat
+# Cloudflare Web Analytics token (from dash.cloudflare.com > Web Analytics). Leave empty to disable.
+cloudflare_analytics_token: "3de4c22ee3374193ac1dac60a5f8166e"
 
 # Build settings
 theme: minima
