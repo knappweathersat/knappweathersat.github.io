@@ -3,6 +3,7 @@ layout: project
 title: ISCCP-H
 subtitle: International Satellite Cloud Climatology Project H-Series
 permalink: /isccp-h/
+mention_tag: isccp
 featured_image: /assets/images/goes-globe.png
 image_caption: ISCCP-H global cloud coverage from geostationary satellites
 related_links:
@@ -23,7 +24,7 @@ Building on the foundational ISCCP program established in the 1980s, ISCCP-H ext
 ISCCP-H stands as one of the most comprehensive global cloud datasets available to the scientific community:
 
 - **Multi-decade Climate Record:** Continuous observations spanning multiple satellite generations, enabling long-term climate trend analysis
-- **Global Coverage:** Near-continuous observations from the full geostationary satellite constellation covering all longitudes and polar satellites, covering all latitudes
+- **Global Coverage:** Near-continuous observations from the full geostationary constellation (all longitudes), complemented by polar-orbiting satellites (all latitudes)
 - **International Collaboration:** Integration of data from NOAA, EUMETSAT, JMA, and other international partners
 - **Climate Research Foundation:** Essential dataset for cloud-climate feedback studies and radiation budget analysis
 - **Model Validation:** Critical reference for evaluating climate model cloud simulations
@@ -46,8 +47,7 @@ ISCCP-H data are maintained by NOAA NCEI and available to the research community
 The ISCCP-H methodology, development, and applications are documented in:
 
 - **Young, A. H., K. R. Knapp, A. Inamdar, W. Hankins, and W. B. Rossow, 2018:** The International Satellite Cloud Climatology Project H-Series climate data record product. *Earth System Science Data*, 10, 583-593. [https://doi.org/10.5194/essd-10-583-2018](https://doi.org/10.5194/essd-10-583-2018)
-
-s- **Knapp, K. R., and Coauthors, 2021:** Globally Gridded Satellite Observations for Climate Studies. *Bulletin of the American Meteorological Society*, 102, E1570-E1588.
+- **Rossow, W. B., K. R. Knapp, and A. H. Young, 2022:** International Satellite Cloud Climatology Project: Extending the Record. *Journal of Climate*, 35, 141-158. [https://doi.org/10.1175/JCLI-D-21-0157.1](https://doi.org/10.1175/JCLI-D-21-0157.1)
 
 Additional publications and technical documentation are available on the [Publications page](/publications/).
 

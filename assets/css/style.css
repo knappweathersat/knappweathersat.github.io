@@ -755,3 +755,50 @@ a {
     margin-bottom: 1.5rem;
   }
 }
+/* ================================
+   Recent uses (project pages)
+   ================================ */
+.recent-uses {
+  margin: 2.5rem 0 1rem;
+  padding: 1.5rem;
+  background-color: var(--color-light);
+  border-left: 4px solid var(--color-primary);
+  border-radius: 4px;
+}
+
+.recent-uses h2 {
+  margin-top: 0;
+}
+
+.recent-uses-intro {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.recent-uses ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.recent-uses li {
+  margin-bottom: 1rem;
+  padding-left: 0;
+}
+
+.recent-uses li a {
+  font-weight: 600;
+}
+
+.recent-uses-venue {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--color-dark);
+  opacity: 0.8;
+}
+
+.recent-uses-note {
+  display: block;
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}

@@ -3,6 +3,7 @@ layout: project
 title: GridSat-B1
 subtitle: Gridded Satellite (GridSat) B1 data
 permalink: /gridsat-b1/
+mention_tag: gridsat
 featured_image: /assets/images/GulfCoast.jpg
 image_caption: GridSat-B1 global coverage
 related_links:
@@ -28,7 +29,7 @@ As a pioneering climate data record, GridSat merges observations from multiple g
 
 GridSat is currently being modernized to incorporate next-generation satellite platforms (including GOES-16 through GOES-19) and updated calibration methodologies using VIIRS-based approaches. The goal is seamless extension of this foundational climate record with improved accuracy and operational sustainability.
 
-*Last updated: February 2026*
+*Last updated: January 2027*
 
 ## Data access
 
@@ -45,7 +46,8 @@ GridSat is currently being modernized to incorporate next-generation satellite p
     * Explore: [Browse Bucket](https://noaa-cdr-gridsat-b1-pds.s3.amazonaws.com/index.html)
 
 ## Presentations and papers
-* [GridSat-B1 Poster at the 2026 AMS Annual Meeting](/assets\files\AMS Houston GridSat B1 Poster.pdf)
+* [GridSat-B1 poster at the 2026 AMS Annual Meeting, Houston (PDF)](/assets/files/AMS%20Houston%20GridSat%20B1%20Poster.pdf)
+* Knapp, K. R., and Coauthors, 2011: Globally Gridded Satellite Observations for Climate Studies. *Bulletin of the American Meteorological Society*, 92, 893-907. [https://doi.org/10.1175/2011BAMS3039.1](https://doi.org/10.1175/2011BAMS3039.1)
 
 ## Data Description
 

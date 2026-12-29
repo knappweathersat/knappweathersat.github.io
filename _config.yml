@@ -52,6 +52,8 @@ exclude:
    - Gemfile.lock
    - vendor
    - README.md
+   - Recommendations.md
+   - _private
 #   - node_modules/
 
 

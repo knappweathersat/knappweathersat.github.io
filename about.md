@@ -32,8 +32,9 @@ During my 25+ years at NOAA's National Centers for Environmental Information (NC
 I designed and developed several foundational satellite climate datasets that continue to serve the global research community:
 - **GridSat-B1 CDR** — Gridded geostationary satellite infrared dataset spanning 40+ years
 - **ISCCP-H** — International Satellite Cloud Climatology Project H-Series, premier global cloud dataset
-- **VGAC** — VIIRS Geostationary Area Coverage product for next-generation platforms can produce data from legacy algorithms.
-- **IBTrACS** — International Best Track Archive for Climate Stewardship, the authoritative global tropical cyclone record with 3,250+ citations
+- **VGAC** — VIIRS Global Area Coverage, a reduced-resolution VIIRS product that lets legacy climate algorithms continue onto next-generation polar-orbiting satellites
+- **GOES FCDR** — GOES Fundamental Climate Data Record, a uniformly calibrated and navigated 40+ year GOES imager record now in development
+- **IBTrACS** — International Best Track Archive for Climate Stewardship, the authoritative global tropical cyclone record with 4,100+ citations
 
 ### International Experience
 I have extensive experience coordinating satellite climate initiatives across international agencies and research programs:

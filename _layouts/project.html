@@ -18,6 +18,8 @@ layout: default
   <div class="content-wrapper">
     {{ content }}
 
+    {% if page.mention_tag %}{% include recent-uses.html %}{% endif %}
+
     {% if page.related_links %}
     <aside class="related-links">
       <h3>Related Resources</h3>

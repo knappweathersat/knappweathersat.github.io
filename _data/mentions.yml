@@ -1,0 +1,173 @@
+# Curated highlights of recent work that uses Ken Knapp's datasets.
+# Source: the "Product Mentions Tracker" Google Doc (confirmed Log rows only; never the Watch list).
+# Each entry: date (YYYY-MM-DD, publication date), datasets (tags: gridsat, ibtracs, isccp, vgac, goes-fcdr),
+# title, venue, type (paper | preprint | dataset | event), use (one sentence), url.
+# Rendered by _includes/recent-uses.html on project pages that set `mention_tag`.
+
+- date: 2026-12-23
+  datasets: [vgac]
+  title: "VIIRS Global Area Coverage (VGAC): a reduced resolution VIIRS dataset for climate data record continuity"
+  venue: Earth System Science Data
+  type: paper
+  use: The VGAC dataset paper (Knapp, Casey and Rao) documenting how one VIIRS orbit is reduced to AVHRR GAC-like resolution so legacy climate records can continue.
+  url: https://doi.org/10.5194/essd-18-9809-2026
+
+- date: 2026-12-11
+  datasets: [gridsat, ibtracs]
+  title: Effects of Ambient Parameters on Intensities of Tropical Cyclones in the Northwestern Pacific Based on the GEFS Product
+  venue: Journal of Marine Science and Engineering
+  type: paper
+  use: IBTrACS supplies storm histories and verification; GridSat-B1 infrared imagery supplies the cold-cloud predictors for post-processing GEFS intensity forecasts.
+  url: https://doi.org/10.3390/jmse14242421
+
+- date: 2026-12-07
+  datasets: [gridsat]
+  title: Observed Similarities Between Convective Aggregation and the Zonal Mesoscale Structure of the Intertropical Convergence Zone
+  venue: Tellus
+  type: paper
+  use: GridSat-B1 infrared and water-vapor imagery (1990-2020) is the observational basis for detecting the ITCZ and its convective clusters over the tropical Atlantic.
+  url: https://doi.org/10.16993/tellus.4251
+
+- date: 2026-11-29
+  datasets: [isccp]
+  title: "Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates"
+  venue: NeurIPS 2026 Tackling Climate Change with Machine Learning workshop (arXiv)
+  type: preprint
+  use: Same-storm image pairs from HURSAT-B1, derived from ISCCP B1, are used to measure how a learned intensity estimator responds to different satellites viewing one storm.
+  url: https://arxiv.org/abs/2612.00055
+
+- date: 2026-10-28
+  datasets: [isccp, ibtracs]
+  title: Causal-prior-constrained deep learning for rapid-intensification warning of western North Pacific tropical cyclones
+  venue: arXiv
+  type: preprint
+  use: A vision transformer is pre-trained on more than 300,000 HURSAT-B1 (ISCCP B1-derived) frames, with IBTrACS defining the storm population and the rapid-intensification labels.
+  url: https://arxiv.org/abs/2610.40304
+
+- date: 2026-10-15
+  datasets: [ibtracs]
+  title: "Can AI Forecast the Extremes? Evaluating Probabilistic Weather Models on Tropical Cyclones"
+  venue: arXiv
+  type: preprint
+  use: IBTrACS positions, winds and pressures are the ground truth for verifying AI probabilistic weather models (GenCast, FGN, FCN3) on tropical cyclones.
+  url: https://arxiv.org/abs/2610.22077
+
+- date: 2026-09-17
+  datasets: [ibtracs]
+  title: Operational tropical cyclone forecasting with AI
+  venue: Nature
+  type: paper
+  use: Google DeepMind's operational cyclone model is co-trained on IBTrACS (about 5,000 observed storms) and verified against IBTrACS best tracks for track, intensity and wind radii.
+  url: https://doi.org/10.1038/s41586-026-10953-2
+
+- date: 2026-09-04
+  datasets: [ibtracs]
+  title: A Global Surface Turbulence Heat Flux Dataset resolving tropical cyclones
+  venue: Earth System Science Data
+  type: paper
+  use: IBTrACS wind speed and radius of maximum wind are blended into the CCMP wind field to build a global surface heat flux dataset that resolves tropical cyclones.
+  url: https://doi.org/10.5194/essd-18-6421-2026
+
+- date: 2026-09-02
+  datasets: [gridsat, ibtracs]
+  title: "TC-Next: Zero-Shot Multimodal Cyclone Forecasting"
+  venue: arXiv
+  type: preprint
+  use: GridSat-B1 11 micron infrared imagery is the satellite input and IBTrACS best tracks supply training labels and verification for a multimodal cyclone forecasting model.
+  url: https://arxiv.org/abs/2609.02085
+
+- date: 2026-07-30
+  datasets: [ibtracs]
+  title: "RABTracks: Reanalysis-Augmented Best Tracks for Tropical Cyclones"
+  venue: Earth System Science Data Discussions
+  type: preprint
+  use: IBTrACS is the base archive that RABTracks augments and the reference against which every reanalysis track is matched and scored.
+  url: https://doi.org/10.5194/essd-2026-403
+
+- date: 2026-07-01
+  datasets: [gridsat, ibtracs]
+  title: "The Perception-Physics Paradox: Probing Scientific Alignment with TC-BENCH"
+  venue: International Conference on Machine Learning (ICML 2026)
+  type: paper
+  use: TC-BENCH pairs GridSat-B1 infrared crops with IBTrACS positions and intensities for thousands of cyclones to probe whether vision foundation models encode physically meaningful storm structure.
+  url: https://arxiv.org/abs/2605.24782
+
+- date: 2026-06-01
+  datasets: [goes-fcdr, isccp]
+  title: Third GEO-Ring Workshop
+  venue: EUMETSAT
+  type: event
+  use: International workshop gathering user feedback on the 2019-2024 GEO-Ring test radiance record and consolidating specifications for the full geostationary-ring record behind ISCCP-NG.
+  url: https://www.eumetsat.int/third-geo-ring-workshop
+
+- date: 2026-05-26
+  datasets: [ibtracs]
+  title: A Reanalysis-Based Global Tropical Cyclone Tracks Dataset for the Twentieth Century (RGTracks-20C)
+  venue: Earth System Science Data
+  type: paper
+  use: IBTrACS is the observational benchmark for validating reconstructed twentieth-century cyclone tracks, and its minimum pressures are assimilated into the 20CRv3 reanalysis.
+  url: https://essd.copernicus.org/articles/18/3587/2026/
+
+- date: 2026-04-11
+  datasets: [gridsat]
+  title: The Climate Hazards Center Infrared Precipitation with Stations, Version 3
+  venue: Nature Scientific Data
+  type: paper
+  use: The GridSat-B1 3-hourly thermal infrared archive is one of two geostationary sources behind CHIRP3, supplying the infrared data used to estimate rainfall over 1981-2000.
+  url: https://doi.org/10.1038/s41597-026-07096-4
+
+- date: 2026-03-10
+  datasets: [isccp, gridsat]
+  title: All-day global cloud physical properties products with 0.07 degree resolution retrieved from geostationary satellite imagers, 2000-2022 (DaYu-GCP)
+  venue: Earth System Science Data
+  type: paper
+  use: ISCCP-H is the benchmark for the new cloud-property retrievals and fills gaps in the GridSat-B1 input at missing 3-hourly time slots.
+  url: https://doi.org/10.5194/essd-18-1813-2026
+
+- date: 2026-02-01
+  datasets: [isccp, goes-fcdr]
+  title: "A GEO-Ring of Spectral Radiances: Toward a Next Generation of the International Satellite Cloud Climatology Project (ISCCP-NG)"
+  venue: Bulletin of the American Meteorological Society
+  type: paper
+  use: Lays out the intercalibrated geostationary-ring radiance record that extends the historical ISCCP B1 and GOES archives into ISCCP-NG (K. R. Knapp is a co-author).
+  url: https://doi.org/10.1175/BAMS-D-24-0161.1
+
+- date: 2026-01-30
+  datasets: [ibtracs]
+  title: "TCBench: A Benchmark for Tropical Cyclone Track and Intensity Forecasting at the Global Scale"
+  venue: arXiv
+  type: preprint
+  use: IBTrACS is the observational foundation of a global benchmark that scores AI weather models (AIFS, Pangu, GenCast and others) on cyclone track and intensity.
+  url: https://arxiv.org/abs/2601.23268
+
+- date: 2026-01-29
+  datasets: [gridsat, ibtracs]
+  title: "A Global High-Resolution Precipitation Climate Record: PERSIANN-CCS-CDR Version 2.0"
+  venue: Nature Scientific Data
+  type: paper
+  use: GridSat-B1 geostationary infrared is the sole input driving the full-record (1983-present) sub-product of this 0.04 degree, 3-hourly precipitation climate data record.
+  url: https://doi.org/10.1038/s41597-026-06625-5
+
+- date: 2026-01-28
+  datasets: [goes-fcdr]
+  title: Towards the Creation of GOES Fundamental Climate Data Record
+  venue: 106th AMS Annual Meeting
+  type: event
+  use: Progress report on building the GOES FCDR as NOAA's contribution to a global geostationary-ring (GeoRing) climate data record with EUMETSAT.
+  url: https://ams.confex.com/ams/106ANNUAL/meetingapp.cgi/Paper/474399
+
+- date: 2026-01-08
+  datasets: [vgac]
+  title: Extended AVHRR Polar Pathfinder CDR, version 2 (v02r00)
+  venue: NOAA NCEI Climate Data Record Program
+  type: dataset
+  use: The version 2 fundamental climate data record is generated from AVHRR GAC and VGAC (S-NPP, NOAA-20, NOAA-21), extending the polar record into the VIIRS era.
+  url: https://www.ncei.noaa.gov/products/climate-data-records/extended-avhrr-polar-pathfinder
+
+- date: 2025-11-18
+  datasets: [ibtracs]
+  title: Resolving Sources of Uncertainty in AI Weather Forecasting (Pangu-Bayes)
+  venue: arXiv
+  type: preprint
+  use: A held-out cohort of 90 cyclones from the 2023 season is verified against IBTrACS to score track, pressure and wind improvements over leading AI and NWP models.
+  url: https://arxiv.org/abs/2511.14218

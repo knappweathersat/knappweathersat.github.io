@@ -3,6 +3,7 @@ layout: project
 title: IBTrACS
 subtitle: International Best Track Archive for Climate Stewardship
 permalink: /ibtracs/
+mention_tag: ibtracs
 featured_image: /assets/images/hurricane-irma.png
 image_caption: IBTrACS global tropical cyclone tracking
 related_links:
@@ -24,7 +25,7 @@ IBTrACS has become the definitive source for historical tropical cyclone informa
 
 ## Impact
 
-- **3,250+ citations** in scientific literature, making it one of the most widely referenced climate datasets
+- **4,100+ citations** in scientific literature, making it one of the most widely referenced climate datasets
 - **Official WMO dataset** recognized as the authoritative global tropical cyclone archive
 - **IPCC assessments** rely on IBTrACS for tropical cyclone climate change analysis
 - **Operational use** by National Hurricane Center (NHC) and international forecast centers

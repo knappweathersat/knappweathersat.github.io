@@ -3,6 +3,7 @@ layout: project
 title: VGAC
 subtitle: VIIRS Global Area Coverage
 permalink: /vgac/
+mention_tag: vgac
 featured_image: /assets/images/Texas.png
 image_caption: VGAC global coverage
 related_links:
@@ -20,7 +21,7 @@ VIIRS Global Area Coverage (VGAC) is a comprehensive satellite record that provi
 
 VGAC is under active development, with ongoing work to expand multi-satellite support across all JPSS platforms, implement cloud-based parallel processing architecture, and establish routine operational production capabilities.
 
-*Last updated: February 2026*
+*Last updated: January 2027*
 
 ## Data Access
 ### NCEI Archive
@@ -36,7 +37,8 @@ The operational and archived data are produced by and available from NCICS (in c
 Data will also likely be available on NODD (NOAA Open Data Dissemination)
 
 ## Presentations and papers
-* [VGAC presentation at 2026 AMS Annual Meeting](/assets/files/AMS VGAC presentation 12.1.pdf)
+* Knapp, K. R., P. N. Casey, and Y. D. Rao, 2026: VIIRS Global Area Coverage (VGAC): a reduced resolution VIIRS dataset for climate data record continuity. *Earth System Science Data*, 18, 9809-9829. [https://doi.org/10.5194/essd-18-9809-2026](https://doi.org/10.5194/essd-18-9809-2026)
+* [Implementing VIIRS Global Area Coverage (VGAC): Bridging Climate Data Records with Modern Satellite Capabilities - presentation at the 2026 AMS Annual Meeting, Houston (PDF)](/assets/files/AMS%20VGAC%20presentation%2012.1.pdf)
 
 ## Data Description
 The data are reprojected to provide a product similar to legacy AVHRR GAC data. This includes:

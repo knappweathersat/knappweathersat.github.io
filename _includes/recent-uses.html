@@ -1,0 +1,29 @@
+{%- assign tag = page.mention_tag -%}
+{%- assign papers = "" | split: "" -%}
+{%- assign preprints = "" | split: "" -%}
+{%- assign sorted = site.data.mentions | sort: "date" | reverse -%}
+{%- for m in sorted -%}
+  {%- if m.datasets contains tag -%}
+    {%- if m.type == "preprint" -%}
+      {%- assign preprints = preprints | push: m -%}
+    {%- else -%}
+      {%- assign papers = papers | push: m -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign items = papers | concat: preprints -%}
+{%- if items.size > 0 -%}
+<section class="recent-uses">
+  <h2 id="recent-uses">Recent uses of {{ page.title }}</h2>
+  <p class="recent-uses-intro">A sample of recent work built on this dataset, peer-reviewed publications first (updated January 2027).</p>
+  <ul>
+    {%- for m in items limit: 8 %}
+    <li>
+      <a href="{{ m.url }}" target="_blank" rel="noopener noreferrer">{{ m.title }}</a>
+      <span class="recent-uses-venue">{{ m.venue }}, {{ m.date | date: "%Y" }}{% if m.type == "preprint" %} (preprint){% endif %}</span>
+      <span class="recent-uses-note">{{ m.use }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif -%}
