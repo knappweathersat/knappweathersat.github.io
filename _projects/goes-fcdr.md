@@ -17,19 +17,21 @@ related_links:
     url: /publications/
 ---
 
-<!-- DRAFT: written by Claude from the 2024 (J1B.6) and 2026 (12.2) AMS abstracts.
-     Ken to verify: satellites/period covered, current phase of work, partners named,
-     and especially the Data Access section (currently a placeholder). -->
-
 ## Overview
 
 The GOES Fundamental Climate Data Record (FCDR) is an effort to turn more than four decades of Geostationary Operational Environmental Satellite (GOES) imager observations into a single, climate-quality record: uniformly calibrated, consistently navigated, quality-assessed, and delivered in one common format. The raw GOES archive spans many instrument generations, each with its own calibration history, navigation quirks, and data anomalies. An FCDR removes those seams so the record can be used with confidence for climate analysis.
 
-I initiated this effort while at NOAA and continue to contribute to it. The GOES FCDR is the U.S. contribution to a larger international goal: a globally merged, intercalibrated geostationary record (the "GeoRing") being developed in collaboration with EUMETSAT.
+The GOES FCDR is the U.S. contribution to a larger international goal: a globally merged, intercalibrated geostationary record (the "GeoRing") being developed in collaboration with EUMETSAT.
 
 ## Current Status
 
-The GOES FCDR is under active development. Current work focuses on the GVAR era (GOES-8 through GOES-15): detecting and flagging radiometric anomalies, harmonizing calibration across satellites, and correcting navigation so that every image is placed consistently. Earlier generations (SMS-1 through GOES-7) will follow, with the goal of a 40+ year record.
+The GOES FCDR is under active development. Current work focuses on the GVAR era (GOES-8 through GOES-15): 
+
+* detecting and flagging radiometric anomalies, 
+* harmonizing calibration across satellites, and 
+* correcting navigation 
+
+so that every image is placed consistently. Earlier generations (SMS-1 through GOES-7) will follow, with the goal of a 40+ year record.
 
 *Last updated: January 2027*
 
@@ -42,7 +44,7 @@ The GOES FCDR is under active development. Current work focuses on the GVAR era 
 
 ## Data Access
 
-The GOES FCDR has not yet been publicly released. Data are expected to be distributed through NOAA NCEI and the NOAA Open Data Dissemination (NODD) program when available. In the meantime, the related [GridSat-B1](/gridsat-b1/) and [ISCCP B1](https://www.ncei.noaa.gov/products/satellite/international-satellite-cloud-climatology-b1) products provide access to the underlying geostationary observations.
+The GOES FCDR has not yet been publicly released. Data are expected to be distributed through NOAA NCEI and the AWS Open Data program when available. In the meantime, the related [GridSat-B1](/gridsat-b1/) and [ISCCP B1](https://www.ncei.noaa.gov/products/satellite/international-satellite-cloud-climatology-b1) products provide access to the underlying geostationary observations.
 
 ## Presentations and papers
 
@@ -55,7 +57,7 @@ The GOES FCDR has not yet been publicly released. Data are expected to be distri
 Building an FCDR from heritage GOES data involves several coordinated steps:
 
 - **Quality assessment:** Automated detection of radiometric anomalies (dropped lines, striping, calibration excursions) with quality flags carried in the output so users can filter with confidence
-- **Uniform calibration:** Intercalibration of each GOES imager against stable reference sensors, following Global Space-based Inter-Calibration System (GSICS) practices, so that brightness temperatures and reflectances are consistent across satellite generations
+- **Uniform calibration:** Intercalibration of each GOES imager against stable reference sensors so that brightness temperatures and reflectances are consistent across satellite generations
 - **Navigation:** Consistent geolocation and correction of navigation errors in the historical record
 - **Common format:** A single, documented netCDF structure for all satellites, meeting NOAA Climate Data Record Program standards
 - **Lineage:** Builds on the ISCCP B1 archive and the GridSat-B1 heritage, extending the same stewardship approach from gridded products back to full-resolution imager data
