@@ -23,18 +23,20 @@ VGAC is under active development, with ongoing work to expand multi-satellite su
 
 *Last updated: January 2027*
 
-## Data Access
-### NCEI Archive
-Operational and archived data at NCEI are available with a 3-5 week latency. Some of the data are available by 
-[HTTPS download](https://www.ncei.noaa.gov/data/viirs-global-area-coverage/access/)
+## Data access
 
-For the entire archive period of record, users would need to contact NCEI directly: ncei.orders@noaa.gov
-
-### Routinely updated data
-The operational and archived data are produced by and available from NCICS (in cooperation with NCEI). The data are available generally with a 3 hour latency at their anonymous FTP server:  
-**ftp://filsrv.cicsnc.org/vgac/data/**
-
-Data will also likely be available on NODD (NOAA Open Data Dissemination)
+* **Routinely updated data** (usually 3-hour latency) - *produced by NCICS in cooperation with NCEI*
+  * NOAA Open Data Dissemination (NODD) - AWS
+    * Description: VIIRS Global Area Coverage (VGAC) from NOAA-20 and NOAA-21, 2022-present
+    * Resource type: `S3 Bucket`
+    * Amazon Resource Name (ARN): `arn:aws:s3:::noaa-vgac-pds`
+    * AWS Region: us-east-1
+    * AWS CLI Access (No AWS account required): `aws s3 ls --no-sign-request s3://noaa-vgac-pds/`
+    * Explore: [Browse Bucket](https://noaa-vgac-pds.s3.amazonaws.com/index.html)
+  * NCICS anonymous FTP server: `ftp://filsrv.cicsnc.org/vgac/data/`
+* **NCEI Archive** (usually 3-5 week latency)
+  * [Some of the data are available by HTTPS download](https://www.ncei.noaa.gov/data/viirs-global-area-coverage/access/)
+  * For the entire archive period of record, contact NCEI directly: ncei.orders@noaa.gov
 
 ## Presentations and papers
 * Knapp, K. R., P. N. Casey, and Y. D. Rao, 2026: VIIRS Global Area Coverage (VGAC): a reduced resolution VIIRS dataset for climate data record continuity. *Earth System Science Data*, 18, 9809-9829. [https://doi.org/10.5194/essd-18-9809-2026](https://doi.org/10.5194/essd-18-9809-2026)
